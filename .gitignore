@@ -1,0 +1,10 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Arquivos de sistema (se usar VS Code)
+.vscode/
